@@ -1,0 +1,50 @@
+2025-03-01 10:00:01 INFO Server started
+2025-03-01 10:00:03 INFO Configuration loaded
+2025-03-01 10:00:05 INFO Listening on port 8080
+2025-03-01 10:00:07 WARNING High memory usage: 81%
+2025-03-01 10:00:09 INFO Healthcheck passed
+2025-03-01 10:00:11 ERROR Connection timeout to 192.168.1.10
+2025-03-01 10:00:13 ERROR Connection timeout to 192.168.1.11
+2025-03-01 10:00:15 ERROR Connection timeout to 192.168.1.12
+2025-03-01 10:00:17 ERROR Connection timeout to 192.168.1.13
+2025-03-01 10:00:19 ERROR Connection timeout to 192.168.1.14
+2025-03-01 10:00:21 ERROR Connection timeout to 192.168.1.15
+2025-03-01 10:00:23 ERROR Connection timeout to 192.168.1.16
+2025-03-01 10:00:25 ERROR Connection timeout to 192.168.1.17
+2025-03-01 10:00:27 ERROR Connection timeout to 192.168.1.18
+2025-03-01 10:00:29 ERROR Connection timeout to 192.168.1.19
+2025-03-01 10:00:31 ERROR Connection timeout to 192.168.1.20
+2025-03-01 10:00:33 ERROR Connection timeout to 192.168.1.21
+2025-03-01 10:00:35 INFO Circuit breaker reset
+2025-03-01 10:00:37 WARNING High memory usage: 84%
+2025-03-01 10:00:39 INFO Worker pool scaled to 6
+2025-03-01 10:00:41 INFO Cache warmup started
+2025-03-01 10:00:43 INFO Cache warmup finished
+2025-03-01 10:00:45 INFO User login: user_01
+2025-03-01 10:00:47 INFO User login: user_02
+2025-03-01 10:00:49 INFO User login: user_03
+2025-03-01 10:02:19 WARNING Request queue length is 120
+2025-03-01 10:02:21 INFO Autoscaler increased workers
+2025-03-01 10:02:23 INFO Payment request accepted id=PAY-1001
+2025-03-01 10:02:25 INFO Payment request accepted id=PAY-1002
+2025-03-01 10:02:27 INFO Payment request accepted id=PAY-1003
+2025-03-01 10:02:29 INFO Retry scheduled for task-42
+2025-03-01 10:02:31 INFO Retry scheduled for task-43
+2025-03-01 10:02:33 INFO Retry scheduled for task-44
+2025-03-01 10:02:35 WARNING Duplicate transaction detected
+2025-03-01 10:02:37 WARNING Duplicate transaction detected
+2025-03-01 10:02:39 WARNING Duplicate transaction detected
+2025-03-01 10:02:41 WARNING Duplicate transaction detected
+2025-03-01 10:02:43 WARNING Duplicate transaction detected
+2025-03-01 10:02:45 INFO Background cleanup started
+2025-03-01 10:02:47 INFO Background cleanup finished
+2025-03-01 10:02:49 CRITICAL Disk usage reached 95%
+2025-03-01 10:02:51 WARNING High memory usage: 88%
+2025-03-01 10:02:53 INFO Alert acknowledged by on-call
+2025-03-01 10:02:55 INFO Endpoint /metrics scraped
+2025-03-01 10:02:57 INFO Endpoint /ready scraped
+2025-03-01 10:02:59 INFO Endpoint /live scraped
+2025-03-01 10:03:01 INFO Rolling deploy started
+2025-03-01 10:03:03 INFO Rolling deploy finished
+2025-03-01 10:03:05 INFO System stable
+2025-03-01 10:03:07 INFO Shutdown signal not received

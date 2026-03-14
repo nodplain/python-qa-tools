@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Monitor Report</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 24px;
+      background: #f8fafc;
+      color: #111827;
+    }
+    h1 {
+      margin-bottom: 4px;
+    }
+    .meta {
+      margin-bottom: 16px;
+      color: #4b5563;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+    }
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+    }
+    th {
+      background: #1f2937;
+      color: #f9fafb;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .status-up {
+      color: #166534;
+      font-weight: 600;
+    }
+    .status-down {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>Service Availability Report</h1>
+  <div class="meta">Generated at: 2026-03-14 17:59:46</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Хост</th>
+        <th>Порт</th>
+        <th>Статус</th>
+        <th>Задержка (мс)</th>
+        <th>Время проверки</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>google.com</td>
+        <td>80</td>
+        <td class="status-up">UP</td>
+        <td>60.2</td>
+        <td>2026-03-14 17:59:43</td>
+      </tr>
+      
+      <tr>
+        <td>github.com</td>
+        <td>443</td>
+        <td class="status-up">UP</td>
+        <td>97.34</td>
+        <td>2026-03-14 17:59:43</td>
+      </tr>
+      
+      <tr>
+        <td>8.8.8.8</td>
+        <td>53</td>
+        <td class="status-up">UP</td>
+        <td>7.36</td>
+        <td>2026-03-14 17:59:43</td>
+      </tr>
+      
+      <tr>
+        <td>1.1.1.1</td>
+        <td>443</td>
+        <td class="status-down">DOWN</td>
+        <td>N/A</td>
+        <td>2026-03-14 17:59:43</td>
+      </tr>
+      
+    </tbody>
+  </table>
+</body>
+</html>

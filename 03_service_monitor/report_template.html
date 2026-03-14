@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Monitor Report</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 24px;
+      background: #f8fafc;
+      color: #111827;
+    }
+    h1 {
+      margin-bottom: 4px;
+    }
+    .meta {
+      margin-bottom: 16px;
+      color: #4b5563;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+    }
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+    }
+    th {
+      background: #1f2937;
+      color: #f9fafb;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .status-up {
+      color: #166534;
+      font-weight: 600;
+    }
+    .status-down {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>Service Availability Report</h1>
+  <div class="meta">Generated at: {{ generated_at }}</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Хост</th>
+        <th>Порт</th>
+        <th>Статус</th>
+        <th>Задержка (мс)</th>
+        <th>Время проверки</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in results %}
+      <tr>
+        <td>{{ item.host }}</td>
+        <td>{{ item.port }}</td>
+        <td class="{{ 'status-up' if item.status == 'UP' else 'status-down' }}">{{ item.status }}</td>
+        <td>{{ item.latency_ms if item.latency_ms is not none else 'N/A' }}</td>
+        <td>{{ item.timestamp }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
